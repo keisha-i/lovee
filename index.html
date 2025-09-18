@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>303</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff0f6;
+      font-family: 'Dancing Script', cursive;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    .envelope {
+      position: relative;
+      width: 60vw;
+      max-width: 220px;
+      height: 40vw;
+      max-height: 150px;
+      background: #ff4b5c;
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      margin: 0 auto;
+    }
+
+    .heart {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 12vw;
+      max-font-size: 50px;
+      color: #fff;
+    }
+
+    button {
+      margin-top: 40px;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 25px;
+      background: #ff4b5c;
+      color: white;
+      font-size: 5vw;
+      max-font-size: 20px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff7eb3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="envelope">
+      <div class="heart">❤️</div>
+    </div>
+    <button onclick="goToLove()">Open</button>
+  </div>
+
+  <script>
+    function goToLove() {
+      window.location.href = "secret.html";
+    }
+  </script>
+</body>
+</html>
